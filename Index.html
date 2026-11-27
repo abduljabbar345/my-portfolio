@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <title>Jabbar | Frontend Developer & Web Designer</title>
+  <meta name="description" content="Personal portfolio of Jabbar - Frontend Developer and Web Designer." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <nav class="nav container">
+      <a href="#home" class="logo">AJ Developer <span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= 1. HERO SECTION ================= -->
+
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-hello">Hello, I'm</p>
+          <h1>Abdul Jabbar</h1>
+          <h2 class="hero-title">Full Stack Engineer | Frontend & Backend Specialist</h2>
+          <h4 class="hero-intro">
+           Transforming ideas into robust, interactive, and full-stack digital experiences 
+          with cutting-edge frontend and backend development.
+          </h4>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Contact</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="portfolio.pic.jpeg" alt="Jabbar - professional portfolio photo" />
+        </div>
+      </div>
+    </section>
+   <!-- ================= 1. My Skills SECTION ================= -->
+   <section id="skills" class="section">
+             <h1 style="text-align: center;">My Skills</h1>
+  <div class="container">
+    <div class="skills-box">
+     <li><strong>Frontend Development:</strong> Crafting intuitive, responsive interfaces with HTML5, CSS3, JavaScript, Angular, and Bootstrap.</li>
+    <li><strong>Backend & Architecture:</strong> Engineering secure server-side logic using PHP (Laravel) and C# (.NET).</li>
+    <li><strong>Databases:</strong> Designing and managing structured data with MySQL, SQL Server.</li>
+    <li><strong>Tools & CMS:</strong> Delivering scalable content solutions via WordPress and managing clean code repositories with GitHub.</li>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. SERVICES SECTION ================= -->
+    <section id="services" class="section section-gray">
+      <div class="container">
+        <h2 class="section-title">My Services</h2>
+        <p class="section-subtitle">End-to-end web development solutions tailored to bring your ideas to life</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Custom Web Development</h3>
+            <p>Building responsive, pixel-perfect, and user-friendly websites from scratch using HTML5, CSS3, JavaScript, Angular, and Bootstrap.</p>
+          </div>
+          <div class="card">
+            <h3>Full-Stack & Backend Solutions</h3>
+            <p>Engineering robust and secure server-side logic, APIs, and complete web applications using PHP (Laravel) and C# (.NET).</p>
+          </div>
+          <div class="card">
+            <h3>Database Design & Management</h3>
+            <p>Architecting secure, reliable, and well-structured relational databases utilizing MySQL and SQL Server for seamless data handling.</p>
+          </div>
+          <div class="card">
+            <h3>CMS & Content Solutions</h3>
+            <p>Developing, customizing, and managing scalable dynamic websites using WordPress CMS along with clean version control via GitHub.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. Contact SECTION ================= -->
+
+
+<section id="contact" class="section">
+  <div class="container contact-inner">
+
+    <div class="contact-info">
+      <p class="contact-label">Let's talk</p>
+      <h2>Contact</h2>
+      <p class="contact-text">Have a question or a project in mind? Feel free to reach out.</p>
+      <p class="contact-location"><strong>Location:</strong> Pakistan</p>
+    </div>
+
+    <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="5641faaa-5bc4-48b8-9775-76f4d452f80f">
+      <input type="hidden" name="subject" value="New Message from My Portfolio">
+      <input type="checkbox" name="botcheck" style="display: none;">
+
+      <div class="form-row">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+      </div>
+
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn btn-primary form-btn">Send Message</button>
+      <p class="form-status" id="formStatus"></p>
+    </form>
+
+  </div>
+</section>
+
+  </main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+
+    <div class="footer-col">
+      <h3>Location</h3>
+      <p>Pakistan<br>Working remotely, worldwide</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Around the Web</h3>
+      <div class="social-icons">
+  <a href="https://wa.me/923222107130" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+       <a href="https://github.com/abduljabbar345" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/abdul-jabbar-ramzan/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>About Me</h3>
+      <p>I am a Full Stack Engineer who builds clean, modern and responsive websites that gives users a smooth experience.</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>Abdul Jabbar &copy; 2026. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
